@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Projets Web</title>
+    <style>
+        body {
+            background: #0a1833;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+        /* Stickers flottants en fond stylés */
+        .bg-sticker {
+            position: absolute;
+            font-size: 2.8rem;
+            opacity: 0.22;
+            user-select: none;
+            pointer-events: none;
+            filter: blur(0.5px) drop-shadow(0 0 12px #00eaff);
+            animation: float-stylish 7s ease-in-out infinite alternate;
+        }
+        .bg1 { left: 8vw;  top: 10vh;  animation-delay: 0s;}
+        .bg2 { left: 82vw; top: 18vh;  animation-delay: 1.5s;}
+        .bg3 { left: 48vw; top: 82vh;  animation-delay: 3.2s;}
+        .bg4 { left: 22vw; top: 62vh;  animation-delay: 2.1s;}
+        .bg5 { left: 72vw; top: 68vh;  animation-delay: 4.2s;}
+        .bg6 { left: 38vw; top: 28vh;  animation-delay: 5.1s;}
+        .bg7 { left: 62vw; top: 12vh;  animation-delay: 6.1s;}
+        .bg8 { left: 18vw; top: 78vh;  animation-delay: 2.8s;}
+        .bg9 { left: 55vw; top: 45vh;  animation-delay: 3.7s;}
+        .bg10{ left: 30vw; top: 35vh;  animation-delay: 1.2s;}
+        .bg11{ left: 75vw; top: 50vh;  animation-delay: 5.7s;}
+        .bg12{ left: 60vw; top: 80vh;  animation-delay: 4.9s;}
+        @keyframes float-stylish {
+            0%   { transform: translateY(0) scale(1) rotate(0deg);}
+            25%  { transform: translateY(-18px) scale(1.08) rotate(-8deg);}
+            50%  { transform: translateY(-32px) scale(1.12) rotate(6deg);}
+            75%  { transform: translateY(-18px) scale(1.08) rotate(-8deg);}
+            100% { transform: translateY(0) scale(1) rotate(0deg);}
+        }
+        .message-box {
+            position: relative;
+            background: #222e44;
+            padding: 2rem 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+            max-width: 500px;
+            text-align: center;
+            z-index: 1;
+            overflow: hidden;
+        }
+        .message-box::before {
+            content: "";
+            position: absolute;
+            top: -30px;
+            left: -30px;
+            right: -30px;
+            bottom: -30px;
+            z-index: -1;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #00ffe7, #00bfff, #00ff99, #00bfff, #00ffe7, #ff00cc, #00ffea);
+            filter: blur(32px) brightness(1.5);
+            opacity: 0.7;
+            animation: neon-glow 4s linear infinite;
+            background-size: 400% 400%;
+        }
+        @keyframes neon-glow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .stickers {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        .code-block {
+            background: #111b2b;
+            color: #00eaff;
+            font-family: 'Fira Mono', 'Consolas', monospace;
+            font-size: 1rem;
+            border-radius: 8px;
+            padding: 0.7rem 1rem;
+            margin: 1rem 0;
+            text-align: left;
+            overflow-x: auto;
+        }
+        .numbers {
+            font-size: 1.5rem;
+            letter-spacing: 0.2em;
+            margin-bottom: 1rem;
+        }
+        .message-box h1 {
+            color: #fff;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 8px #00ffe7, 0 0 16px #00bfff;
+        }
+        .message-box p {
+            color: #eafaff;
+            font-size: 1.1rem;
+            text-shadow: 0 0 4px #00ffe7;
+        }
+        /* Animation stylée pour chaque lettre */
+        @keyframes letter-glow {
+            0%, 100% { 
+                text-shadow: 0 0 8px #00ffe7, 0 0 16px #00bfff;
+                color: #fff;
+                transform: translateY(0) scale(1);
+            }
+            20% {
+                text-shadow: 0 0 16px #00eaff, 0 0 32px #00bfff;
+                color: #00eaff;
+                transform: translateY(-6px) scale(1.1) rotate(-3deg);
+            }
+            40% {
+                text-shadow: 0 0 24px #00ffe7, 0 0 40px #00bfff;
+                color: #fff;
+                transform: translateY(0) scale(1.05) rotate(2deg);
+            }
+            60% {
+                text-shadow: 0 0 16px #00eaff, 0 0 32px #00bfff;
+                color: #00eaff;
+                transform: translateY(6px) scale(1.1) rotate(3deg);
+            }
+            80% {
+                text-shadow: 0 0 8px #00ffe7, 0 0 16px #00bfff;
+                color: #fff;
+                transform: translateY(0) scale(1);
+            }
+        }
+        .animated-title span {
+            display: inline-block;
+            animation: letter-glow 2.5s infinite;
+        }
+        .nowrap { white-space: nowrap; }
+    </style>
+</head>
+<body>
+    <!-- Stickers flottants en fond stylés -->
+    <span class="bg-sticker bg1">💻</span>
+    <span class="bg-sticker bg2">🖥️</span>
+    <span class="bg-sticker bg3">⌨️</span>
+    <span class="bg-sticker bg4">🖱️</span>
+    <span class="bg-sticker bg5">👾</span>
+    <span class="bg-sticker bg6">🧑‍💻</span>
+    <span class="bg-sticker bg7">🔢</span>
+    <span class="bg-sticker bg8">💡</span>
+    <span class="bg-sticker bg9">🕹️</span>
+    <span class="bg-sticker bg10">💾</span>
+    <span class="bg-sticker bg11">📟</span>
+    <span class="bg-sticker bg12">🖲️</span>
+    <div class="message-box">
+        <div class="stickers">
+            💻🖥️⌨️🖱️🖲️🕹️🧑‍💻👾
+        </div>
+        <h1 class="animated-title">
+            <span style="animation-delay:0s">B</span><span style="animation-delay:0.05s">i</span><span style="animation-delay:0.10s">e</span><span style="animation-delay:0.15s">n</span><span style="animation-delay:0.20s">v</span><span style="animation-delay:0.25s">e</span><span style="animation-delay:0.30s">n</span><span style="animation-delay:0.35s">u</span><span style="animation-delay:0.40s">e</span>
+            <span style="animation-delay:0.45s"> </span>
+            <span style="animation-delay:0.50s">s</span><span style="animation-delay:0.55s">u</span><span style="animation-delay:0.60s">r</span>
+            <span style="animation-delay:0.65s"> </span>
+            <span style="animation-delay:0.70s">m</span><span style="animation-delay:0.75s">o</span><span style="animation-delay:0.80s">n</span>
+            <span style="animation-delay:0.85s"> </span>
+            <span style="animation-delay:0.90s">s</span><span style="animation-delay:0.95s">i</span><span style="animation-delay:1.00s">t</span><span style="animation-delay:1.05s">e</span>
+            <span style="animation-delay:1.10s"> </span>
+            <span style="animation-delay:1.15s">d</span><span style="animation-delay:1.20s">e</span>
+            <span style="animation-delay:1.25s"> </span>
+            <span class="nowrap">
+                <span style="animation-delay:1.30s">p</span><span style="animation-delay:1.35s">r</span><span style="animation-delay:1.40s">o</span><span style="animation-delay:1.45s">j</span><span style="animation-delay:1.50s">e</span><span style="animation-delay:1.55s">t</span><span style="animation-delay:1.60s">s</span>
+            </span>
+            <span style="animation-delay:1.65s"> </span>
+            <span style="animation-delay:1.70s">w</span><span style="animation-delay:1.75s">e</span><span style="animation-delay:1.80s">b</span>
+            <span style="animation-delay:1.85s"> </span>
+            <span style="animation-delay:1.90s">🚀</span>
+        </h1>
+        <div class="numbers">
+            1️⃣ 2️⃣ 3️⃣ 4️⃣ 5️⃣ 6️⃣ 7️⃣ 8️⃣ 9️⃣ 0️⃣
+        </div>
+        <p>
+            Je travaille sur différents projets de sites web et j'ai besoin de votre aide pour les améliorer.<br>
+            Ce site vous permet de découvrir mes réalisations de façon simple et agréable.<br>
+            N'hésitez pas à parcourir mes projets et à me faire part de vos retours. sur mon compte github.
+        </p>
+        <div class="stickers">
+            👨‍💻👩‍💻🧑‍💻🖥️💾📟💡🕹️
+        </div>
+        <div class="code-block">
+            <span style="color:#ffcb6b;">const</span> <span style="color:#82aaff;">projets</span> = [<span style="color:#c3e88d;">"site web"</span>, <span style="color:#c3e88d;">"application"</span>, <span style="color:#c3e88d;">"jeu JS"</span>];<br>
+            console.log(<span style="color:#c3e88d;">projets.join(", ")</span>);
+        </div>
+        <div class="stickers">
+            🧑‍💻💻🖥️⌨️🖱️🕹️👾
+        </div>
+    </div>
+</body>
+</html>
